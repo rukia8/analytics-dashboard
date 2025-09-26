@@ -1,0 +1,11 @@
+id,stage,days,location,role
+C001,applied,3,Toronto,Frontend
+C002,phone,7,Remote,Backend
+C003,onsite,12,Toronto,Fullstack
+C004,offer,18,SF,Data
+C005,applied,2,Remote,Frontend
+C006,phone,6,SF,Backend
+C007,onsite,10,Toronto,Data
+C008,offer,21,Remote,Fullstack
+C009,applied,4,SF,Frontend
+C010,phone,8,Remote,Data
